@@ -1,0 +1,48 @@
+{
+ "frame": {
+  "width": 800,
+  "height": 640
+ },
+ "cast": [
+  {
+   "name": "doc",
+   "src": "emd-doc.glb",
+   "x": 0,
+   "z": 0,
+   "rotY": 0.1,
+   "shoulderLift": 0.04,
+   "mirror": true
+  }
+ ],
+ "interfaces": [
+  {
+   "type": "navigate",
+   "rect": [
+    0,
+    0,
+    1,
+    1
+   ]
+  }
+ ],
+ "camera": {
+  "fov": 20,
+  "position": [
+   0.3,
+   1.4,
+   6.4
+  ],
+  "target": [
+   0,
+   0.84,
+   0
+  ]
+ },
+ "fit": [
+  0.028,
+  0.108,
+  0.228,
+  0.957
+ ],
+ "round": 20
+}

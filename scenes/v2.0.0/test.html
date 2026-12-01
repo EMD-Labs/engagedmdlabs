@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EngagedMD scenes 2.0.0: test</title></head>
+<body style="margin:0;background:#fff">
+<!-- Serve this folder over http (e.g. npx serve .) and open test.html. Card labels use Recoleta when the page loads it, as the site does. -->
+<section style="display:flex;justify-content:center;padding:48px 0"><div><div data-emd-hero data-doc-src="emd-doc.glb" data-flo-src="emd-flo.glb"
+     style="position:relative;width:min(600px,calc(100vw - 48px));aspect-ratio:600/578;margin:0 auto">
+  <img data-emd-poster src="hero-poster.webp" width="1200" height="1156" fetchpriority="high"
+       style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block" alt="The EngagedMD patient app on a tablet, with Doc and Flo">
+</div></div></section>
+<section style="display:flex;justify-content:center;padding:48px 0"><div><div data-emd-scene="joy-journey.scene.json"
+     style="position:relative;width:min(800px,calc(100vw - 48px));aspect-ratio:800/640;margin:0 auto">
+  <img data-emd-poster src="joy-journey-poster.webp" width="1600" height="1280" fetchpriority="high"
+       style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block" alt="The EngagedMD Patient Journey Builder on a tablet, with Joy">
+</div></div></section>
+<section style="display:flex;justify-content:center;padding:48px 0"><div><div data-emd-scene="doc-navigate.scene.json"
+     style="position:relative;width:min(800px,calc(100vw - 48px));aspect-ratio:800/640;margin:0 auto">
+  <img data-emd-poster src="doc-navigate-poster.webp" width="1600" height="1280" fetchpriority="high"
+       style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block" alt="The EngagedMD Navigate dashboard on a tablet and phone, with Doc">
+</div></div></section>
+<section style="display:flex;justify-content:center;padding:48px 0"><div><div data-emd-scene="max-strip.scene.json"
+     style="position:relative;width:min(600px,calc(100vw - 48px));aspect-ratio:600/192;margin:0 auto">
+  <img data-emd-poster src="max-strip-poster.webp" width="1200" height="384" fetchpriority="high"
+       style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block" alt="A bar chart of client fall-off from intake to treatment, with Max">
+</div></div></section>
+<script type="module" src="emd-stage.js"></script>
+</body></html>

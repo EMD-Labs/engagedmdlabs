@@ -1,0 +1,50 @@
+{
+ "frame": {
+  "width": 800,
+  "height": 640
+ },
+ "cast": [
+  {
+   "name": "joy",
+   "src": "emd-joy.glb",
+   "x": 0,
+   "z": 0,
+   "rotY": -0.1,
+   "intro": "wave",
+   "roundClip": "wave",
+   "motion": "procedural",
+   "shoulderLift": 0.035
+  }
+ ],
+ "interfaces": [
+  {
+   "type": "journey",
+   "rect": [
+    0.00875,
+    0.05625,
+    0.86375,
+    0.786
+   ]
+  }
+ ],
+ "camera": {
+  "fov": 20,
+  "position": [
+   -0.3,
+   1.4,
+   6.4
+  ],
+  "target": [
+   0,
+   0.84,
+   0
+  ]
+ },
+ "fit": [
+  0.665,
+  0.15,
+  0.9,
+  0.955
+ ],
+ "round": 20
+}

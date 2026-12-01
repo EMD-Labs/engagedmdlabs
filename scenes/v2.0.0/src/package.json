@@ -1,0 +1,13 @@
+{
+  "name": "emd-stage",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild runtime/embed.js --bundle --format=esm --minify --outfile=emd-stage.js --loader:.svg=text --loader:.txt=text --banner:js=\"/*! emd-stage.js 2.0.0 | EngagedMD scene player (hero, Joy journey, Doc navigate, Max strip) | three.js r187 */\""
+  },
+  "devDependencies": {
+    "three": "0.187.0",
+    "esbuild": "^0.28.2"
+  }
+}
